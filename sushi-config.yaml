@@ -34,7 +34,7 @@ dependencies:
   ch.fhir.ig.ch-core:
     uri: http://fhir.ch/ig/ch-core/ImplementationGuide/ch.fhir.ig.ch-core
     version: current
-  ch.fhir.ig.ch-lab-report: 2.0.0
+  ch.fhir.ig.ch-lab-report: current
 
 pages:
   index.md:
