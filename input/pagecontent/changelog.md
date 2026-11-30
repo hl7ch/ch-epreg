@@ -4,6 +4,7 @@ All significant changes to this FHIR implementation guide will be documented on 
 Updated dependencies; applied corresponding IG updates and technical fixes required by the updated HL7 IG Publisher.
 * Update dependencies
    * CH Core: 6.0.0 -> 7.0.0
+   * CH LAB-Report: 2.0.0 -> current
    * hl7.terminology.r4: 7.0.1 -> 7.4.0
 
 ### STU 1 (2025-12-16)
