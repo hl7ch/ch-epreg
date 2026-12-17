@@ -15,7 +15,7 @@ Please note that not all data elements from the concept have been mapped in this
 
 </div>
 
-**Download**: You can download this implementation guide in the [npm package format](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification) from [here](package.tgz).
+**Download**: You can download this implementation guide in the [npm package format](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification) from [here](../package.tgz).
 
 
 ### MustSupport
