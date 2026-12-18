@@ -1,6 +1,6 @@
 All significant changes to this FHIR implementation guide will be documented on this page.
 
-### STU 1 Sequence - v1.0.1 (2026-12-17)
+### STU 1 Sequence - v1.0.1 (2026-12-18)
 Updated dependencies; applied corresponding IG updates and technical fixes required by the updated HL7 IG Publisher.
 * Update dependencies
    * CH Core: 6.0.0 -> 7.0.0
