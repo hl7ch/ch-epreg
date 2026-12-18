@@ -7,13 +7,9 @@ The pregnancy passport represents a snapshot of pregnancy-related information at
 
 This implementation guide is based on the concept for the exchange format of the electronic pregnancy passport ([de](https://www.e-health-suisse.ch/upload/documents/eSchwangerschaftspass_Konzept_de.pdf), [fr](https://www.e-health-suisse.ch/upload/documents/eDossiergrossesse_Concept_fr.pdf)).
 
-<div markdown="1" class="stu-note">
-
 [Changelog](changelog.html) with significant changes, open and closed issues.
 
 Please note that not all data elements from the concept have been mapped in this first version of the implementation guide. However, all elements and sections described in the guide (document structure / use cases, etc.) have already been mapped, enabling an initial use of the pregnancy passport. You can find the current status under [Mapping Concept Data Elements](mapping-concept-dataelements.html).
-
-</div>
 
 **Download**: You can download this implementation guide in the [npm package format](https://confluence.hl7.org/display/FHIR/NPM+Package+Specification) from [here](../package.tgz).
 
