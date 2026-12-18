@@ -2,7 +2,7 @@
   "package-id" : "ch.fhir.ig.ch-epreg",
   "version" : "1.0.1",
   "path" : "http://fhir.ch/ig/ch-epreg/1.0.1",
-  "mode" : "technical-correction",
+  "mode" : "milestone",
   "status" : "trial-use",
   "sequence" : "STU 1",
   "desc" : "HL7 Switzerland STU 1 Technical Correction",
