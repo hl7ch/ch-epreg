@@ -1,7 +1,11 @@
 All significant changes to this FHIR implementation guide will be documented on this page.
 
-### STU 2 Ballot (unreleased)
-
+### STU 1 Sequence - v1.0.1 (2026-12-18)
+Updated dependencies; applied corresponding IG updates and technical fixes required by the updated HL7 IG Publisher.
+* Update dependencies
+   * CH Core: 6.0.0 -> 7.0.0
+   * hl7.terminology.r4: 7.0.1 -> 7.5.0
+* Fixes for QA errors: unique titles for the examination examples (mother/child), link to the package download
 
 ### STU 1 (2025-12-16)
 
