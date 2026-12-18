@@ -1,5 +1,7 @@
 All significant changes to this FHIR implementation guide will be documented on this page.
 
+### STU 2 Ballot (unreleased)
+
 ### STU 1 Sequence - v1.0.2 (2026-12-18)
 Technical correction: only one CH Core version in the dependencies.
 * Update dependencies
