@@ -15,7 +15,7 @@ license: CC0-1.0
 copyright: CC0-1.0
 jurisdiction: urn:iso:std:iso:3166#CHE
 date: 2026-12-18
-version: 1.0.1
+version: 1.0.2
 fhirVersion: 4.0.1
 copyrightYear: 2025+
 releaseLabel: trial-use # ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
@@ -34,7 +34,7 @@ dependencies:
   ch.fhir.ig.ch-core:
     uri: http://fhir.ch/ig/ch-core/ImplementationGuide/ch.fhir.ig.ch-core
     version: 7.0.0
-  ch.fhir.ig.ch-lab-report: 2.0.0
+  ch.fhir.ig.ch-lab-report: 2.0.1
 
 pages:
   index.md:
